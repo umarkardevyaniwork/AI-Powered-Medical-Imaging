@@ -1,3 +1,46 @@
+
+# AI-Powered Medical Imaging Platform 🏥
+
+An AI-powered medical imaging platform designed for early disease detection using Deep Learning and full-stack technologies.
+
+## Key Features
+- MRI, CT and X-ray image uploads
+- AI-based disease prediction
+- Confidence score generation
+- Automated medical reports
+- Doctor review and approval
+- Patient scan history
+- Scan comparison
+
+## Supported Disease Categories
+- Brain Tumor
+- Lung Cancer
+- Breast Cancer
+- Oral Cancer
+- Throat Cancer
+
+## Technology Stack
+- Frontend: React.js, Tailwind CSS
+- Backend: Node.js, Express.js
+- AI/ML: Python, Flask, TensorFlow, OpenCV
+- Database: MongoDB
+- Deployment: Docker, NGINX
+
+## Project Team
+- Ankush Kumar
+- Devyani Umarkar
+- Tannu Singh
+- Priyal
+
+## Institution
+Parul University
+
+## Project Guide
+Prof. Pronoy
+
+## Presentation
+See the project PPT in this repository.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
